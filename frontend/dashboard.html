@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quizzify | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Quizzify<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="history.html">History</a>
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <h1 id="welcomeMessage">Welcome!</h1>
+            <p>Ready to challenge yourself today?</p>
+        </section>
+
+        <section class="quiz-section">
+
+            <h2>Choose Your Topic</h2>
+
+            <div class="quiz-grid">
+
+                <div class="quiz-card">
+                    <h3>HTML Quiz</h3>
+                    <p>Test your knowledge of HTML elements, forms and structure.</p>
+                    <button class="start-btn" data-topic="HTML">
+                        Start HTML Quiz
+                    </button>
+                </div>
+
+                <div class="quiz-card">
+                    <h3>CSS Quiz</h3>
+                    <p>Challenge yourself with selectors, layouts and styling.</p>
+                    <button class="start-btn" data-topic="CSS">
+                        Start CSS Quiz
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

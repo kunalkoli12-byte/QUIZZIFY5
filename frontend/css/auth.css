@@ -1,0 +1,271 @@
+
+/* Main layout */
+
+.auth-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+/* Left branding section */
+
+.auth-brand {
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #292044,
+            transparent 45%
+        ),
+        #101019;
+
+    padding: 45px 10%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.brand-content {
+    max-width: 480px;
+    margin: auto 0;
+}
+
+
+.brand-content h1 {
+    font-size: clamp(40px, 5vw, 62px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+
+.brand-content h1 span {
+    color: var(--primary-color);
+}
+
+
+.brand-content > p:last-child {
+    color: var(--muted-color);
+    font-size: 17px;
+}
+
+
+.brand-footer {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+
+/* Right form section */
+
+.auth-form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 8%;
+}
+
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+.form-heading {
+    margin-bottom: 35px;
+}
+
+
+.form-heading h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+
+.form-heading p {
+    color: var(--muted-color);
+}
+
+
+/* Form fields */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.form-group input {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    background-color: var(--surface-color);
+    color: var(--text-color);
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 15px;
+
+    transition: border-color 0.3s;
+}
+
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+}
+
+
+.form-group input::placeholder {
+    color: #71717a;
+}
+
+
+/* Password visibility */
+
+.password-wrapper {
+    position: relative;
+}
+
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+
+    color: var(--primary-color);
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* Error message */
+
+.error-message {
+    color: #f87171;
+    font-size: 13px;
+    margin-bottom: 12px;
+    min-height: 18px;
+}
+
+
+/* Login button */
+
+.login-btn {
+    width: 100%;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* Links */
+
+.auth-switch {
+    text-align: center;
+    color: var(--muted-color);
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+
+.auth-switch a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.back-home {
+    display: block;
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: var(--muted-color);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-brand {
+        min-height: 250px;
+        padding: 25px 7%;
+    }
+
+    .brand-content {
+        margin: 45px 0 20px;
+    }
+
+    .brand-content h1 {
+        font-size: 38px;
+    }
+
+    .brand-footer {
+        display: none;
+    }
+
+    .auth-form-section {
+        padding: 55px 7%;
+        align-items: flex-start;
+    }
+
+}
+
+
+
+/* Registration page adjustments */
+
+#registerForm .form-group {
+    margin-bottom: 17px;
+}
+
+#registerForm .form-group input {
+    padding: 12px 15px;
+}
+
+#registerForm .login-btn {
+    margin-top: 5px;
+}
+
+
+/* Slightly reduce spacing on smaller screens */
+
+@media (max-width: 768px) {
+
+    #registerForm .form-group {
+        margin-bottom: 15px;
+    }
+
+}

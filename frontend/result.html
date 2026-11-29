@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result | Quizzify</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+
+    <main class="result-container">
+
+        <h1>Quiz Completed!</h1>
+        <p class="result-subtitle">Here is your performance summary.</p>
+
+        <!-- Score summary -->
+        <section class="score-card">
+            <div class="percentage" id="percentage">0%</div>
+
+            <h2 id="scoreText">0 / 0 Correct</h2>
+
+            <p id="performanceMessage"></p>
+        </section>
+
+        <!-- Quiz statistics -->
+        <section class="stats-container">
+            <div class="stat-card">
+                <h3 id="totalQuestions">0</h3>
+                <p>Total Questions</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="correctAnswers">0</h3>
+                <p>Correct Answers</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="incorrectAnswers">0</h3>
+                <p>Incorrect Answers</p>
+            </div>
+        </section>
+
+        <!-- Answer review -->
+        <section class="review-section">
+            <h2>Answer Review</h2>
+            <div id="answersContainer"></div>
+        </section>
+
+        <!-- Navigation -->
+        <div class="result-actions">
+            <button id="dashboardBtn">Back to Dashboard</button>
+            <button id="historyBtn">View History</button>
+        </div>
+
+    </main>
+
+    <script src="js/result.js"></script>
+</body>
+</html>
+

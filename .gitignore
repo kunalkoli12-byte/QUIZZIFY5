@@ -1,0 +1,15 @@
+# Backend private files
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+Backend/venv/
+Backend/.venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quizzify | Take Quiz</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Quizzify<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="history.html">History</a>
+        </div>
+    </nav>
+
+    <main class="quiz-container">
+
+        <!-- Quiz heading -->
+        <section class="quiz-header">
+            <h1 id="quizTitle">HTML Quiz</h1>
+            <p>Test your knowledge and challenge yourself!</p>
+        </section>
+
+        <!-- Quiz progress -->
+        <section class="quiz-progress-section">
+
+            <div class="progress-info">
+                <span id="questionCounter">Question 1 of 10</span>
+                <span id="progressPercentage">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+        </section>
+
+        <!-- Question area -->
+        <section class="question-card">
+
+            <h2 id="questionText">
+                Loading question...
+            </h2>
+
+            <div id="optionsContainer" class="options-container">
+
+                <!-- Options will be generated using JavaScript -->
+
+            </div>
+
+            <p id="quizError" class="error-message"></p>
+
+            <div class="quiz-actions">
+
+                <button id="nextBtn" class="next-btn" disabled>
+                    Next Question
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>

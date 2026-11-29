@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attempt Review | Quizzify</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+
+    <main class="result-container">
+
+        <h1>Previous Quiz Review</h1>
+        <p class="result-subtitle">Review your previous performance.</p>
+
+        <section class="score-card">
+            <div class="percentage" id="percentage">0%</div>
+            <h2 id="scoreText">0 / 0 Correct</h2>
+            <p id="attemptDate"></p>
+        </section>
+
+        <section class="stats-container">
+            <div class="stat-card">
+                <h3 id="totalQuestions">0</h3>
+                <p>Total Questions</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="correctAnswers">0</h3>
+                <p>Correct Answers</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="incorrectAnswers">0</h3>
+                <p>Incorrect Answers</p>
+            </div>
+        </section>
+
+        <section class="review-section">
+            <h2>Answer Review</h2>
+            <div id="answersContainer"></div>
+        </section>
+
+        <div class="result-actions">
+            <button id="historyBtn">Back to History</button>
+            <button id="dashboardBtn">Dashboard</button>
+        </div>
+
+        <p id="reviewError"></p>
+
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/attempt-review.js"></script>
+
+</body>
+</html>
